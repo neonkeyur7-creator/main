@@ -1,0 +1,752 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Will You Be My Valentine, Aarya?</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lavishly+Yours&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            background-color: #ff6991;
+            font-family: 'Poppins', sans-serif;
+            color: #fff;
+            overflow-x: hidden;
+            min-height: 100vh;
+            padding: 20px;
+            background-image: 
+                radial-gradient(circle at 10% 20%, rgba(255, 200, 220, 0.4) 0%, transparent 25%),
+                radial-gradient(circle at 90% 80%, rgba(255, 220, 230, 0.4) 0%, transparent 25%),
+                radial-gradient(circle at 50% 50%, rgba(255, 180, 200, 0.3) 0%, transparent 35%);
+            animation: gentleBgPulse 8s ease-in-out infinite;
+        }
+        
+        @keyframes gentleBgPulse {
+            0%, 100% { background-color: #ff6991; }
+            50% { background-color: #ff7aa1; }
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            text-align: center;
+            padding: 20px;
+            position: relative;
+        }
+        
+        /* Header */
+        header {
+            margin-bottom: 30px;
+            animation: softFloat 6s ease-in-out infinite;
+        }
+        
+        @keyframes softFloat {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        
+        h1 {
+            font-family: 'Lavishly Yours', cursive;
+            font-size: 4.5rem;
+            margin-bottom: 10px;
+            text-shadow: 3px 3px 0 rgba(217, 74, 117, 0.8);
+            animation: gentleGlow 4s ease-in-out infinite;
+            color: #fff;
+        }
+        
+        @keyframes gentleGlow {
+            0%, 100% { 
+                text-shadow: 3px 3px 0 rgba(217, 74, 117, 0.8),
+                            0 0 20px rgba(255, 255, 255, 0.4);
+            }
+            50% { 
+                text-shadow: 3px 3px 0 rgba(217, 74, 117, 0.8),
+                            0 0 30px rgba(255, 255, 255, 0.7);
+            }
+        }
+        
+        .subtitle {
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            opacity: 0.9;
+            font-style: italic;
+        }
+        
+        /* Colorful Cats Section */
+        .cat-garden {
+            position: relative;
+            height: 220px;
+            margin: 40px 0;
+            overflow: hidden;
+        }
+        
+        .cat {
+            position: absolute;
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: contain;
+            animation: catFloat 6s ease-in-out infinite;
+            filter: drop-shadow(0 5px 15px rgba(0, 0, 0, 0.15));
+            transition: transform 0.5s ease;
+        }
+        
+        .cat:hover {
+            transform: scale(1.1) rotate(5deg);
+        }
+        
+        @keyframes catFloat {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            50% { transform: translateY(-15px) rotate(2deg); }
+        }
+        
+        /* Different colorful cats */
+        .cat-1 {
+            left: 8%;
+            top: 30px;
+            width: 140px;
+            height: 120px;
+            background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 120"><defs><linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:%23ffb6c1;stop-opacity:1" /><stop offset="100%" style="stop-color:%23ff69b4;stop-opacity:1" /></linearGradient></defs><path fill="url(%23grad1)" d="M70,30 C90,5 120,20 125,45 C135,70 135,95 125,105 C115,115 85,120 70,120 C55,120 25,115 15,105 C5,95 5,70 15,45 C20,20 50,5 70,30 Z"/><circle cx="55" cy="55" r="12" fill="%23333"/><circle cx="85" cy="55" r="12" fill="%23333"/><circle cx="55" cy="55" r="5" fill="%23fff"/><circle cx="85" cy="55" r="5" fill="%23fff"/><path d="M70,75 Q70,85 60,85" stroke="%23333" stroke-width="4" fill="none"/><path d="M40,35 Q30,25 20,30" stroke="%23ffffff" stroke-width="5" fill="none" stroke-opacity="0.8"/><path d="M100,35 Q110,25 120,30" stroke="%23ffffff" stroke-width="5" fill="none" stroke-opacity="0.8"/></svg>');
+            animation-delay: 0s;
+        }
+        
+        .cat-2 {
+            right: 8%;
+            top: 40px;
+            width: 130px;
+            height: 110px;
+            background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 130 110"><defs><linearGradient id="grad2" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:%23ffd700;stop-opacity:1" /><stop offset="100%" style="stop-color:%23ff8c00;stop-opacity:1" /></linearGradient></defs><path fill="url(%23grad2)" d="M65,25 C85,5 110,20 115,40 C125,65 125,85 115,95 C105,105 80,110 65,110 C50,110 25,105 15,95 C5,85 5,65 15,40 C20,20 45,5 65,25 Z"/><circle cx="50" cy="50" r="10" fill="%23333"/><circle cx="80" cy="50" r="10" fill="%23333"/><circle cx="50" cy="50" r="4" fill="%23fff"/><circle cx="80" cy="50" r="4" fill="%23fff"/><path d="M65,70 Q65,80 55,80" stroke="%23333" stroke-width="4" fill="none"/><ellipse cx="65" cy="95" rx="15" ry="8" fill="%23ff4444"/></svg>');
+            animation-delay: 1s;
+        }
+        
+        .cat-3 {
+            left: 30%;
+            bottom: 20px;
+            width: 100px;
+            height: 90px;
+            background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 90"><defs><linearGradient id="grad3" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:%2398fb98;stop-opacity:1" /><stop offset="100%" style="stop-color:%2332cd32;stop-opacity:1" /></linearGradient></defs><path fill="url(%23grad3)" d="M50,20 C65,5 85,15 90,30 C97,50 97,70 90,80 C83,90 65,95 50,95 C35,95 17,90 10,80 C3,70 3,50 10,30 C15,15 35,5 50,20 Z"/><circle cx="40" cy="40" r="8" fill="%23333"/><circle cx="60" cy="40" r="8" fill="%23333"/><circle cx="40" cy="40" r="3" fill="%23fff"/><circle cx="60" cy="40" r="3" fill="%23fff"/><path d="M50,55 Q50,60 45,60" stroke="%23333" stroke-width="3" fill="none"/></svg>');
+            animation-delay: 2s;
+        }
+        
+        .cat-4 {
+            right: 30%;
+            bottom: 40px;
+            width: 110px;
+            height: 95px;
+            background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 95"><defs><linearGradient id="grad4" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:%2387ceeb;stop-opacity:1" /><stop offset="100%" style="stop-color:%2300bfff;stop-opacity:1" /></linearGradient></defs><path fill="url(%23grad4)" d="M55,20 C70,5 90,15 95,30 C102,50 102,70 95,80 C88,90 70,95 55,95 C40,95 22,90 15,80 C8,70 8,50 15,30 C20,15 40,5 55,20 Z"/><circle cx="45" cy="45" r="9" fill="%23333"/><circle cx="65" cy="45" r="9" fill="%23333"/><circle cx="45" cy="45" r="4" fill="%23fff"/><circle cx="65" cy="45" r="4" fill="%23fff"/><path d="M55,60 Q55,65 50,65" stroke="%23333" stroke-width="3" fill="none"/><path d="M30,25 Q22,18 15,20" stroke="%23ffffff" stroke-width="4" fill="none" stroke-opacity="0.8"/><path d="M80,25 Q88,18 95,20" stroke="%23ffffff" stroke-width="4" fill="none" stroke-opacity="0.8"/></svg>');
+            animation-delay: 3s;
+        }
+        
+        /* Floating hearts */
+        .floating-heart {
+            position: absolute;
+            font-size: 2.2rem;
+            animation: heartFloat 4s ease-in-out infinite, heartBeat 1.2s ease-in-out infinite;
+            filter: drop-shadow(0 0 10px rgba(255, 51, 102, 0.7));
+            z-index: 1;
+        }
+        
+        @keyframes heartFloat {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            50% { transform: translateY(-25px) rotate(10deg); }
+        }
+        
+        @keyframes heartBeat {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.3); }
+        }
+        
+        .heart-1 { top: 15%; left: 20%; color: #ff3366; animation-delay: 0s, 0s; }
+        .heart-2 { top: 10%; right: 25%; color: #ff6699; animation-delay: 0.8s, 0.2s; }
+        .heart-3 { bottom: 25%; left: 40%; color: #ff99cc; animation-delay: 1.6s, 0.4s; }
+        .heart-4 { bottom: 15%; right: 30%; color: #ffccdd; animation-delay: 2.4s, 0.6s; }
+        
+        /* Question Box */
+        .question-box {
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.25) 0%, rgba(255, 255, 255, 0.15) 100%);
+            border-radius: 25px;
+            padding: 40px;
+            margin: 40px auto;
+            max-width: 800px;
+            backdrop-filter: blur(12px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+            border: 1px solid rgba(255, 255, 255, 0.4);
+            animation: boxFloat 8s ease-in-out infinite;
+            position: relative;
+            min-height: 400px;
+            overflow: hidden;
+        }
+        
+        @keyframes boxFloat {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        
+        .question {
+            font-size: 3.2rem;
+            margin-bottom: 50px;
+            font-family: 'Lavishly Yours', cursive;
+            color: #fff;
+            text-shadow: 2px 2px 0 rgba(217, 74, 117, 0.7);
+        }
+        
+        /* Buttons Container - FIXED */
+        .buttons-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 30px;
+            margin-top: 50px;
+            position: relative;
+            min-height: 120px;
+        }
+        
+        .btn {
+            padding: 20px 50px;
+            font-size: 2rem;
+            border: none;
+            border-radius: 60px;
+            cursor: pointer;
+            transition: all 0.4s ease;
+            font-weight: bold;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+            font-family: 'Poppins', sans-serif;
+            position: relative;
+            overflow: hidden;
+            z-index: 10;
+        }
+        
+        .btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+            transition: left 0.7s;
+        }
+        
+        .btn:hover::before {
+            left: 100%;
+        }
+        
+        #yes-btn {
+            background: linear-gradient(145deg, #4CAF50, #45a049);
+            color: white;
+            animation: yesPulse 2.5s ease-in-out infinite;
+            position: relative;
+            z-index: 20;
+        }
+        
+        @keyframes yesPulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+        
+        #no-btn {
+            background: linear-gradient(145deg, #f44336, #e53935);
+            color: white;
+            position: absolute;
+            z-index: 15;
+        }
+        
+        .btn:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+        }
+        
+        /* Celebration Message */
+        .message {
+            display: none;
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.3) 0%, rgba(255, 255, 255, 0.2) 100%);
+            border-radius: 25px;
+            padding: 50px;
+            margin: 50px auto;
+            max-width: 900px;
+            animation: messageAppear 1.5s ease-out, messageFloat 6s ease-in-out infinite 1.5s;
+            backdrop-filter: blur(15px);
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.2);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+        }
+        
+        @keyframes messageAppear {
+            0% { opacity: 0; transform: translateY(50px) scale(0.8); }
+            100% { opacity: 1; transform: translateY(0) scale(1); }
+        }
+        
+        @keyframes messageFloat {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-15px); }
+        }
+        
+        .message h2 {
+            font-family: 'Lavishly Yours', cursive;
+            font-size: 4rem;
+            margin-bottom: 40px;
+            color: #fff;
+            text-shadow: 2px 2px 0 rgba(217, 74, 117, 0.7);
+        }
+        
+        .cat-celebration {
+            font-size: 4.5rem;
+            margin: 30px 0;
+            animation: celebrationDance 2s ease-in-out infinite;
+            display: inline-block;
+        }
+        
+        @keyframes celebrationDance {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            25% { transform: translateY(-20px) rotate(-10deg); }
+            50% { transform: translateY(0) rotate(10deg); }
+            75% { transform: translateY(-15px) rotate(-5deg); }
+        }
+        
+        .message p {
+            font-size: 1.9rem;
+            line-height: 1.7;
+            margin-bottom: 30px;
+            text-align: center;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2);
+        }
+        
+        /* Footer */
+        footer {
+            margin-top: 60px;
+            padding: 25px;
+            font-size: 1.4rem;
+            opacity: 0.8;
+            border-top: 1px solid rgba(255, 255, 255, 0.3);
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.1), transparent);
+            border-radius: 15px;
+            backdrop-filter: blur(5px);
+        }
+        
+        /* Escape Messages */
+        .escape-message {
+            position: fixed;
+            background: rgba(0, 0, 0, 0.7);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 20px;
+            font-size: 1.2rem;
+            animation: fadeOut 1s forwards;
+            z-index: 1000;
+            pointer-events: none;
+        }
+        
+        @keyframes fadeOut {
+            0% { opacity: 1; transform: translateY(0); }
+            100% { opacity: 0; transform: translateY(-30px); }
+        }
+        
+        /* Mobile responsive */
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 3.2rem;
+            }
+            
+            .subtitle {
+                font-size: 1.5rem;
+            }
+            
+            .question {
+                font-size: 2.5rem;
+            }
+            
+            .btn {
+                padding: 18px 40px;
+                font-size: 1.8rem;
+            }
+            
+            .buttons-container {
+                flex-direction: column;
+                gap: 20px;
+                min-height: 200px;
+            }
+            
+            #no-btn {
+                position: relative;
+                margin-top: 20px;
+            }
+            
+            .message h2 {
+                font-size: 3rem;
+            }
+            
+            .message p {
+                font-size: 1.6rem;
+            }
+            
+            .cat-garden {
+                height: 180px;
+            }
+            
+            .cat {
+                width: 100px;
+                height: 90px;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            h1 {
+                font-size: 2.5rem;
+            }
+            
+            .question {
+                font-size: 2rem;
+            }
+            
+            .btn {
+                padding: 15px 30px;
+                font-size: 1.5rem;
+            }
+            
+            .cat-garden {
+                height: 150px;
+            }
+            
+            .cat {
+                width: 80px;
+                height: 70px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Happy Valentine's Day!</h1>
+            <p class="subtitle">For the most special person in my life 💖</p>
+        </header>
+        
+        <div class="cat-garden">
+            <div class="cat cat-1"></div>
+            <div class="cat cat-2"></div>
+            <div class="cat cat-3"></div>
+            <div class="cat cat-4"></div>
+            <div class="floating-heart heart-1">❤️</div>
+            <div class="floating-heart heart-2">💖</div>
+            <div class="floating-heart heart-3">💕</div>
+            <div class="floating-heart heart-4">💝</div>
+        </div>
+        
+        <div class="question-box">
+            <h2 class="question">Will you be my Valentine, Aarya?</h2>
+            
+            <div class="buttons-container">
+                <button id="yes-btn" class="btn">YES! 💝</button>
+                <button id="no-btn" class="btn">HMM... MAYBE? 😅</button>
+            </div>
+        </div>
+        
+        <div id="message" class="message">
+            <h2>You Made My Day Perfect! 🥰</h2>
+            <div class="cat-celebration">😻✨🎉🐾💖</div>
+            <p>Thank you for saying yes, Aarya! My heart is overflowing with happiness! 🎊</p>
+            <p>Every moment with you is magical. Let's create beautiful memories together.</p>
+            <p>Can't wait to see you and make this Valentine's Day unforgettable! 💫</p>
+        </div>
+        
+        <footer>
+            <p>Made with all my love and affection 💖</p>
+        </footer>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const noBtn = document.getElementById('no-btn');
+            const yesBtn = document.getElementById('yes-btn');
+            const message = document.getElementById('message');
+            const questionBox = document.querySelector('.question-box');
+            const buttonsContainer = document.querySelector('.buttons-container');
+            
+            // Get boundaries for movement (only within question box)
+            const questionBoxRect = questionBox.getBoundingClientRect();
+            const buttonsContainerRect = buttonsContainer.getBoundingClientRect();
+            
+            // Variables to track button movement
+            let isMoving = false;
+            let moveInterval;
+            let escapeMessages = [
+                "Try harder! 😜",
+                "Not today! 🏃‍♂️",
+                "Catch me if you can!",
+                "Too slow! ⚡",
+                "Nope! Try again!",
+                "Almost had me!",
+                "I'm too quick! 🐱",
+                "Keep trying! 😄",
+                "Missed me! 😅",
+                "You can do it! 😊"
+            ];
+            
+            // Function to show escape message
+            function showEscapeMessage(x, y, text) {
+                const msg = document.createElement('div');
+                msg.className = 'escape-message';
+                msg.textContent = text;
+                msg.style.left = x + 'px';
+                msg.style.top = y + 'px';
+                document.body.appendChild(msg);
+                
+                setTimeout(() => {
+                    msg.remove();
+                }, 1000);
+            }
+            
+            // Function to move NO button randomly within question box
+            function moveNoButton() {
+                if (isMoving) return;
+                
+                isMoving = true;
+                
+                // Get question box boundaries
+                const boxRect = questionBox.getBoundingClientRect();
+                const btnRect = noBtn.getBoundingClientRect();
+                
+                // Calculate boundaries within question box
+                const padding = 20; // Minimum padding from edges
+                const minX = padding;
+                const maxX = boxRect.width - btnRect.width - padding;
+                const minY = buttonsContainer.offsetTop + padding;
+                const maxY = minY + buttonsContainer.offsetHeight - btnRect.height - padding;
+                
+                // Generate random position within boundaries
+                const randomX = Math.max(minX, Math.min(maxX, Math.random() * maxX));
+                const randomY = Math.max(minY, Math.min(maxY, Math.random() * maxY));
+                
+                // Apply position with animation
+                noBtn.style.position = 'absolute';
+                noBtn.style.transition = 'all 0.8s cubic-bezier(0.68, -0.55, 0.27, 1.55)';
+                noBtn.style.left = randomX + 'px';
+                noBtn.style.top = randomY + 'px';
+                
+                // Make button bounce
+                noBtn.style.transform = 'scale(1.1)';
+                setTimeout(() => {
+                    noBtn.style.transform = 'scale(1)';
+                }, 200);
+                
+                // Show escape message near the button
+                const messageText = escapeMessages[Math.floor(Math.random() * escapeMessages.length)];
+                const messageX = boxRect.left + randomX + btnRect.width/2;
+                const messageY = boxRect.top + randomY - 30;
+                showEscapeMessage(messageX, messageY, messageText);
+                
+                // Reset moving state after animation
+                setTimeout(() => {
+                    isMoving = false;
+                }, 800);
+            }
+            
+            // Function to make button move automatically every few seconds
+            function startAutoMove() {
+                // Move immediately
+                moveNoButton();
+                
+                // Then move every 2-4 seconds
+                moveInterval = setInterval(() => {
+                    if (!isMoving) {
+                        moveNoButton();
+                    }
+                }, Math.random() * 2000 + 2000);
+            }
+            
+            // Function to handle NO button click attempt
+            function handleNoClickAttempt(e) {
+                e.preventDefault();
+                e.stopPropagation();
+                
+                // Move button when clicked
+                moveNoButton();
+                
+                // Show click fail message
+                const clickX = e.clientX || e.touches[0].clientX;
+                const clickY = e.clientY || e.touches[0].clientY;
+                showEscapeMessage(clickX, clickY, "Can't click me! 😜");
+                
+                return false;
+            }
+            
+            // Function to handle mouse/touch proximity
+            function handleProximity(e) {
+                if (isMoving) return;
+                
+                const clientX = e.clientX || (e.touches && e.touches[0].clientX);
+                const clientY = e.clientY || (e.touches && e.touches[0].clientY);
+                
+                if (!clientX || !clientY) return;
+                
+                const btnRect = noBtn.getBoundingClientRect();
+                const btnCenterX = btnRect.left + btnRect.width / 2;
+                const btnCenterY = btnRect.top + btnRect.height / 2;
+                
+                const distance = Math.sqrt(
+                    Math.pow(clientX - btnCenterX, 2) + 
+                    Math.pow(clientY - btnCenterY, 2)
+                );
+                
+                // If mouse/finger is within 80px of button, move it
+                if (distance < 80) {
+                    moveNoButton();
+                }
+            }
+            
+            // Function to handle YES button click
+            function handleYesClick() {
+                // Stop auto movement
+                clearInterval(moveInterval);
+                
+                // Show celebration message
+                message.style.display = 'block';
+                
+                // Hide question box with animation
+                questionBox.style.opacity = '0';
+                questionBox.style.transform = 'scale(0.8)';
+                questionBox.style.transition = 'all 0.8s ease';
+                setTimeout(() => {
+                    questionBox.style.display = 'none';
+                }, 800);
+                
+                // Change YES button text
+                yesBtn.textContent = 'THANK YOU! 🎉💖';
+                yesBtn.disabled = true;
+                yesBtn.style.animation = 'none';
+                yesBtn.style.transform = 'scale(1.1)';
+                yesBtn.style.background = 'linear-gradient(145deg, #66bb6a, #4CAF50)';
+                
+                // Stop NO button movement
+                noBtn.style.display = 'none';
+                
+                // Create celebration effects
+                createCelebration();
+                
+                // Play celebration sound
+                playCelebrationSound();
+            }
+            
+            // Function to create celebration effects
+            function createCelebration() {
+                // Create floating hearts
+                for (let i = 0; i < 25; i++) {
+                    setTimeout(() => {
+                        const heart = document.createElement('div');
+                        heart.innerHTML = '💖';
+                        heart.style.position = 'fixed';
+                        heart.style.fontSize = Math.random() * 30 + 20 + 'px';
+                        heart.style.left = Math.random() * 100 + 'vw';
+                        heart.style.top = '100vh';
+                        heart.style.zIndex = '9999';
+                        heart.style.animation = `fall ${Math.random() * 2 + 2}s linear forwards`;
+                        heart.style.opacity = '0.8';
+                        
+                        document.body.appendChild(heart);
+                        
+                        setTimeout(() => {
+                            heart.remove();
+                        }, 3000);
+                    }, i * 100);
+                }
+                
+                // Add CSS for fall animation
+                const fallStyle = document.createElement('style');
+                fallStyle.textContent = `
+                    @keyframes fall {
+                        0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+                        100% { transform: translateY(-100vh) rotate(360deg); opacity: 0; }
+                    }
+                `;
+                document.head.appendChild(fallStyle);
+                
+                // Make cats celebrate
+                const cats = document.querySelectorAll('.cat');
+                cats.forEach(cat => {
+                    cat.style.animation = 'catFloat 1s ease-in-out infinite';
+                    cat.style.filter = 'drop-shadow(0 0 15px rgba(255, 255, 255, 0.8))';
+                });
+            }
+            
+            // Function to play celebration sound
+            function playCelebrationSound() {
+                try {
+                    const audioContext = new (window.AudioContext || window.webkitAudioContext)();
+                    const oscillator = audioContext.createOscillator();
+                    const gainNode = audioContext.createGain();
+                    
+                    oscillator.connect(gainNode);
+                    gainNode.connect(audioContext.destination);
+                    
+                    // Play a happy tune
+                    oscillator.frequency.setValueAtTime(523.25, audioContext.currentTime); // C5
+                    oscillator.frequency.setValueAtTime(659.25, audioContext.currentTime + 0.1); // E5
+                    oscillator.frequency.setValueAtTime(783.99, audioContext.currentTime + 0.2); // G5
+                    oscillator.frequency.setValueAtTime(1046.50, audioContext.currentTime + 0.3); // C6
+                    
+                    gainNode.gain.setValueAtTime(0.3, audioContext.currentTime);
+                    gainNode.gain.exponentialRampToValueAtTime(0.01, audioContext.currentTime + 0.8);
+                    
+                    oscillator.start(audioContext.currentTime);
+                    oscillator.stop(audioContext.currentTime + 0.8);
+                } catch (e) {
+                    console.log("Audio not supported");
+                }
+            }
+            
+            // Event Listeners
+            noBtn.addEventListener('mouseover', moveNoButton);
+            noBtn.addEventListener('touchstart', moveNoButton);
+            noBtn.addEventListener('click', handleNoClickAttempt);
+            
+            // Prevent right click on NO button
+            noBtn.addEventListener('contextmenu', (e) => {
+                e.preventDefault();
+                moveNoButton();
+                return false;
+            });
+            
+            // YES button events
+            yesBtn.addEventListener('click', handleYesClick);
+            yesBtn.addEventListener('touchend', function(e) {
+                e.preventDefault();
+                handleYesClick();
+            });
+            
+            // Mouse and touch proximity detection
+            document.addEventListener('mousemove', handleProximity);
+            document.addEventListener('touchmove', handleProximity);
+            
+            // Start auto movement after a short delay
+            setTimeout(() => {
+                startAutoMove();
+            }, 1000);
+            
+            // Initial position for NO button (near YES button)
+            setTimeout(() => {
+                const yesBtnRect = yesBtn.getBoundingClientRect();
+                const boxRect = questionBox.getBoundingClientRect();
+                
+                noBtn.style.position = 'absolute';
+                noBtn.style.left = (yesBtnRect.left - boxRect.left + yesBtn.offsetWidth + 30) + 'px';
+                noBtn.style.top = yesBtn.offsetTop + 'px';
+            }, 100);
+            
+            // Handle window resize
+            window.addEventListener('resize', () => {
+                if (!isMoving) {
+                    // Keep button within bounds on resize
+                    setTimeout(() => {
+                        moveNoButton();
+                    }, 300);
+                }
+            });
+        });
+    </script>
+</body>
+</html>
